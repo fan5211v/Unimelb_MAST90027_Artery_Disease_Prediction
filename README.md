@@ -88,7 +88,7 @@ Average over the 20 repetitions of cross validation:
 
 ## Files Structure
 
-- **`artery_disease_prediction.Rmd`**: Implementation, evaluation and analysis.
+- **`artery_disease_prediction.R`**: Implementation, evaluation and analysis, with the task structure kept as comments.
 - **`data/`**
   - **`artery.csv`**: The patient data (not included, see Data).
 - **`figures/`**: The figures shown in this README.
@@ -106,13 +106,13 @@ cd Unimelb_MAST90027_Artery_Disease_Prediction
 2. Install the required R packages.
 
 ```bash
-Rscript -e 'install.packages(c("nnet", "rmarkdown"), repos = "https://cloud.r-project.org")'
+Rscript -e 'install.packages("nnet", repos = "https://cloud.r-project.org")'
 ```
 
 3. Place the data at `data/artery.csv`.
 
-4. Knit the R Markdown file in RStudio or using the command line.
+4. Run the R script in RStudio or using the command line.
 
 ```bash
-Rscript -e 'rmarkdown::render("artery_disease_prediction.Rmd")'
+Rscript artery_disease_prediction.R
 ```
